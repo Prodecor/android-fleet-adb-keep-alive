@@ -1,0 +1,4 @@
+# One Android package name per line. Lines starting with # are ignored.
+# Find package names with: adb shell pm list packages | grep <name>
+com.example.app1
+com.example.app2
